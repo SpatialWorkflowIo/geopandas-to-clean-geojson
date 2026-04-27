@@ -1,0 +1,52 @@
+{
+  "type": "FeatureCollection",
+  "name": "demo_parcels",
+  "features": [
+	{
+	  "type": "Feature",
+	  "properties": {
+		"id": 1,
+		"name": "Parcel A",
+		"meta": {
+		  "owner": "City",
+		  "tax": {
+			"year": 2026,
+			"paid": true
+		  }
+		},
+		"notes": null
+	  },
+	  "geometry": {
+		"type": "Polygon",
+		"coordinates": [
+		  [
+			[-122.4201234567, 37.7791234567],
+			[-122.4189234567, 37.7791234567],
+			[-122.4189234567, 37.7804234567],
+			[-122.4201234567, 37.7804234567],
+			[-122.4201234567, 37.7791234567]
+		  ]
+		]
+	  }
+	},
+	{
+	  "type": "Feature",
+	  "properties": {
+		"id": 2,
+		"name": "Parcel B",
+		"meta": {
+		  "owner": "County",
+		  "tax": {
+			"year": 2026,
+			"paid": false
+		  }
+		}
+	  },
+	  "geometry": {
+		"type": "Point",
+		"coordinates": [-122.4195678912, 37.7798765432]
+	  }
+	}
+  ]
+}
+
